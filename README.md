@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I am Damjan Kaloshev, here to grow smart.
 
-<!--
-**KaloshevD/KaloshevD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student at FINKI Skopje, focused on DevSecOps and cloud-native security.
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="Dr.Vegapunk.gif" alt="Dr. Vegapunk" width="400">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [EKS-Terraform](https://github.com/KaloshevD/EKS-Terraform): EKS provisioning with cross-account IAM
+- [k8s-security-baseline](https://github.com/KaloshevD/k8s-security-baseline): umbrella Helm chart for cluster security
+
+## Tools
+AWS · Kubernetes · Terraform · Helm · Ansible
+
+## Contact
+Open to cybersecurity roles · [LinkedIn](https://www.linkedin.com/in/damjan-kaloshev-059a84247/)
